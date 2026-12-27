@@ -55,7 +55,7 @@ export const en: TranslationKeys = {
     under: 'Under',
     over: 'Over',
     from: 'From',
-    footerDisclaimer: '* Base prices exclude special finishing (gold/silver foil, hologram, luminous film). Contact Hotline / Zalo: +84 822.968.412 for custom quotes.',
+    footerDisclaimer: '* Prices apply to standard full-color 3D glossy UV DTF transfers (100% free artwork setup). Contact Hotline / Zalo: +84 822.968.412 for custom quotes.',
   },
   calculator: {
     sectionTitle: 'Instant Price Calculator',
@@ -66,7 +66,7 @@ export const en: TranslationKeys = {
     quantityInputLabel: 'Quantity',
     unitPriceLabel: 'Unit price:',
     minQtyWarning: '⚠️ Minimum {min} {unit}',
-    notePlaceholder: 'E.g., 3D Decal for tumblers, gold foil, die-cut...',
+    notePlaceholder: 'E.g., 3D glossy UV DTF stickers for tumblers, gift boxes, die-cut...',
     addToListBtn: '➕ Add to Quote List',
     tierTableTitle: 'Tiered Pricing — {product}',
     tierQtyHeader: 'Quantity',
