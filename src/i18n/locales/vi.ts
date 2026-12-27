@@ -53,7 +53,7 @@ export const vi = {
     under: 'Dưới',
     over: 'Trên',
     from: 'Từ',
-    footerDisclaimer: '* Đơn giá chưa gồm phí gia công đặc biệt (phủ nhũ vàng/bạc, in hologram, film dạ quang). Liên hệ Hotline / Zalo: 0822.968.412 để nhận báo giá chi tiết.',
+    footerDisclaimer: '* Đơn giá áp dụng cho in tem UV DTF màu phủ bóng nổi 3D tiêu chuẩn (miễn phí 100% thiết kế & dàn file). Liên hệ Hotline / Zalo: 0822.968.412 để nhận báo giá chi tiết.',
   },
   calculator: {
     sectionTitle: 'Máy tính báo giá tức thời',
@@ -64,7 +64,7 @@ export const vi = {
     quantityInputLabel: 'Số lượng',
     unitPriceLabel: 'Đơn giá:',
     minQtyWarning: '⚠️ Tối thiểu {min} {unit}',
-    notePlaceholder: 'Ví dụ: Decal 3D dán cốc giữ nhiệt, nhũ vàng, cắt sẵn...',
+    notePlaceholder: 'Ví dụ: Tem UV DTF phủ bóng nổi 3D dán cốc giữ nhiệt, hộp quà, cắt sẵn...',
     addToListBtn: '➕ Thêm vào danh sách báo giá',
     tierTableTitle: 'Bảng giá bậc thang — {product}',
     tierQtyHeader: 'Số lượng',

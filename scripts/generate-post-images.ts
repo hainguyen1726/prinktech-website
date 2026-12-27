@@ -61,7 +61,7 @@ const PROMPTS: PostImagePrompt[] = [
   },
   {
     filename: 'in-tem-noi-uv-dtf-phu-bong-varnish-cao-cap-3.png',
-    prompt: 'Luxury cosmetic logo printed directly on a transparent glass bottle, gloss varnish finish, gold foil details, no sticker background film, studio lighting, blurred background'
+    prompt: 'Luxury cosmetic logo printed directly on a transparent glass bottle, gloss varnish finish, vibrant tactile 3D UV ink details, no sticker background film, studio lighting, blurred background'
   },
 
   // 4. ung-dung-in-tem-nhan-decal-uv-dtf-doanh-nghiep
